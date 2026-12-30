@@ -1,5 +1,5 @@
 #EXTM3U
-#EXT-X-VERSION:4
+#EXT-X-VERSION:7
 #EXT-X-INDEPENDENT-SEGMENTS
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-206",LANGUAGE="de",NAME="Deutsch",DEFAULT=YES,AUTOSELECT=YES,CHANNELS="2",URI="https://test02.mdn.ors.at/orf/orfs/qxa/orfs-audio_206101_de=206000.m3u8"
 #EXT-X-MEDIA:TYPE=AUDIO,GROUP-ID="audio-aacl-206",LANGUAGE="de",NAME="Deutsch",AUTOSELECT=YES,CHANNELS="2",URI="https://test02.mdn.ors.at/orf/orfs/qxa/orfs-audio_206103_de=206000.m3u8"
